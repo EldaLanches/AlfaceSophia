@@ -1,0 +1,16 @@
+# Site Da Horta à Mesa — Conheça a Alface
+
+Este site foi feito em um único arquivo (`index.html`), usando HTML, CSS e JavaScript. Não precisa instalar nada nem editar código para visualizar.
+
+## Como publicar gratuitamente pelo GitHub Pages
+1. Entre em https://github.com e faça login.
+2. Clique em **New repository** e dê um nome, por exemplo `site-alface`.
+3. Deixe o repositório **Public** e clique em **Create repository**.
+4. Clique em **Add file > Upload files** e envie o arquivo `index.html`.
+5. Clique em **Commit changes**.
+6. Abra **Settings > Pages**.
+7. Em **Build and deployment**, selecione **Deploy from a branch**.
+8. Escolha a branch `main` e a pasta `/ (root)`, depois clique em **Save**.
+9. Aguarde alguns minutos. O GitHub mostrará o endereço do seu site na mesma página.
+
+As imagens são carregadas de URLs externas, então é necessário estar conectado à internet para visualizá-las.

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conheça as etapas do cultivo da alface: manejo, produção orgânica, colheita e armazenamento.">
+  <title>Da Horta à Mesa | Conheça a Alface</title>
+  <style>
+    :root{--green:#245b3b;--green2:#39784c;--lime:#d8edb9;--cream:#f7f7ed;--ink:#203329;--muted:#617267;--white:#fff;--line:#e4eadf}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+    a{color:inherit} .topbar{position:sticky;top:0;z-index:10;background:rgba(247,247,237,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{max-width:1120px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;color:var(--green);font-size:1.1rem;text-decoration:none;letter-spacing:-.4px}.brand span{display:inline-grid;place-items:center;background:var(--lime);width:34px;height:34px;border-radius:11px;margin-right:8px}
+    .navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{text-decoration:none;font-size:.9rem;font-weight:700;color:#486052}.navlinks a:hover{color:var(--green2)}
+    .hero{background:linear-gradient(110deg,rgba(18,55,34,.91),rgba(34,91,56,.78)),url('https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+    .hero-inner{max-width:1120px;margin:auto;padding:94px 24px 100px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}
+    .eyebrow{color:#d8edb9;text-transform:uppercase;letter-spacing:2px;font-size:.76rem;font-weight:800}
+    h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.02;letter-spacing:-3px;margin:16px 0 20px;max-width:700px}
+    .hero p{font-size:1.12rem;color:#e7f0e7;max-width:610px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:800;background:#d8edb9;color:#234b32}.btn.secondary{background:transparent;border:1px solid #c5d9c7;color:white}
+    .hero-note{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:25px;border-radius:24px;backdrop-filter:blur(8px)}
+    .hero-note strong{display:block;font-size:2.3rem;line-height:1.2;color:#e0f2c9}.hero-note p{font-size:.95rem;margin-bottom:0}
+    main{max-width:1120px;margin:auto;padding:0 24px}.section{padding:76px 0}.section-head{max-width:690px;margin-bottom:30px}.kicker{font-size:.76rem;text-transform:uppercase;letter-spacing:1.8px;color:var(--green2);font-weight:800}
+    h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-1.5px;line-height:1.12;margin:8px 0 14px;color:var(--green)}.lead{color:var(--muted);font-size:1.05rem}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.intro-img{width:100%;height:340px;object-fit:cover;border-radius:25px}
+    .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}.fact{background:#edf3e5;border-radius:16px;padding:16px}.fact b{display:block;color:var(--green);font-size:1.15rem}.fact span{font-size:.82rem;color:var(--muted)}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step,.card{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 24px rgba(33,68,43,.045)}
+    .number{width:38px;height:38px;border-radius:12px;background:var(--lime);color:var(--green);display:grid;place-items:center;font-weight:900;margin-bottom:14px}
+    .step h3,.card h3{margin:0 0 8px;color:var(--green);font-size:1.12rem}.step p,.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .organic{background:#eaf1e2;border-radius:28px;padding:42px}.organic-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.organic img{width:100%;height:320px;object-fit:cover;border-radius:20px}
+    .checklist{padding:0;list-style:none}.checklist li{padding:10px 0;border-bottom:1px solid #d5e1ce;color:#405849}.checklist li:before{content:"✓";font-weight:900;color:var(--green2);margin-right:10px}
+    .harvest-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.harvest-grid img{width:100%;height:300px;object-fit:cover;border-radius:22px}
+    .storage{background:var(--green);color:white;border-radius:28px;padding:38px}.storage h2{color:white}.storage .lead{color:#d9e8da}
+    .storage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}.storage-item{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:20px;border-radius:17px}.storage-item b{display:block;color:#d8edb9;margin-bottom:5px}
+    .notice{font-size:.88rem;color:#d9e8da;margin-top:18px}
+    .sources{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font-size:.9rem}.sources a{color:var(--green2)}
+    footer{background:#173d29;color:#dce9dd;padding:25px;text-align:center;font-size:.88rem}
+    .backtop{position:fixed;right:20px;bottom:20px;background:var(--green);color:white;border:0;border-radius:50%;width:46px;height:46px;font-size:1.2rem;cursor:pointer;box-shadow:0 5px 18px #0002;display:none}
+
+    /* Animações e interações */
+    .topbar{transition:box-shadow .3s ease,background .3s ease}
+    .topbar.scrolled{box-shadow:0 8px 25px rgba(25,65,39,.10)}
+    .navlinks a{position:relative;transition:color .25s ease}
+    .navlinks a::after{content:"";position:absolute;left:0;bottom:-6px;width:100%;height:2px;background:var(--green2);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+    .navlinks a:hover::after,.navlinks a.active::after{transform:scaleX(1)}
+    .navlinks a.active{color:var(--green)}
+    .hero .eyebrow,.hero h1,.hero p,.hero-actions,.hero-note{animation:heroEnter .85s both ease-out}
+    .hero h1{animation-delay:.12s}.hero p{animation-delay:.24s}.hero-actions{animation-delay:.36s}.hero-note{animation-delay:.25s;animation-name:floatIn}
+    @keyframes heroEnter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes floatIn{from{opacity:0;transform:translateY(25px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .step,.card,.fact,.storage-item{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+    .step:hover,.card:hover,.fact:hover,.storage-item:hover{transform:translateY(-7px);box-shadow:0 16px 32px rgba(33,68,43,.12);border-color:#c8daba}
+    .number{transition:transform .35s ease,background .35s ease}.step:hover .number{transform:rotate(-8deg) scale(1.12);background:#c5e59d}
+    .intro-img,.organic img,.harvest-grid img{transition:transform .7s ease,filter .7s ease}
+    .intro-img:hover,.organic img:hover,.harvest-grid img:hover{transform:scale(1.025);filter:saturate(1.12)}
+    .btn{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.18)}.btn:active{transform:scale(.97)}
+    .backtop{transition:transform .25s ease,background .25s ease}.backtop:hover{transform:translateY(-4px);background:var(--green2)}
+    .scroll-progress{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:#8bbd68;transition:width .08s linear}
+    .topbar nav{position:relative}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+    @media(max-width:800px){.hero-inner,.intro-grid,.organic-grid,.harvest-grid{grid-template-columns:1fr}.hero-inner{padding:70px 24px}.hero-note{max-width:420px}.steps{grid-template-columns:1fr 1fr}.storage-grid{grid-template-columns:1fr}.navlinks{gap:10px}.navlinks a{font-size:.78rem}}
+    @media(max-width:540px){nav{align-items:flex-start;flex-direction:column}.navlinks{width:100%;justify-content:space-between}.steps{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.section{padding:55px 0}.organic{padding:25px}.storage{padding:26px}h1{letter-spacing:-1.8px}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <nav>
+    <div class="scroll-progress" id="scroll-progress"></div>
+    <a class="brand" href="#inicio"><span>🌱</span>DA HORTA À MESA</a>
+    <div class="navlinks">
+      <a href="#sobre">A alface</a><a href="#manejo">Manejo</a><a href="#organico">Orgânico</a><a href="#colheita">Colheita</a><a href="#armazenamento">Armazenamento</a>
+    </div>
+  </nav>
+</header>
+<section class="hero" id="inicio">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Cultivo, cuidado e qualidade</div>
+      <h1>Da terra até a sua mesa.</h1>
+      <p>Descubra como a alface é produzida: conheça as etapas do manejo, as possibilidades do cultivo orgânico, o momento certo da colheita e os cuidados para conservar essa hortaliça.</p>
+      <div class="hero-actions"><a class="btn" href="#manejo">Conhecer as etapas ↓</a><a class="btn secondary" href="#organico">Ver cultivo orgânico</a></div>
+    </div>
+    <aside class="hero-note"><strong>Uma folha, muitos cuidados.</strong><p>A qualidade da alface começa no preparo do solo e continua até o armazenamento e o consumo.</p></aside>
+  </div>
+</section>
+<main>
+  <section class="section" id="sobre">
+    <div class="intro-grid">
+      <div>
+        <div class="kicker">01 · Conhecendo o produto</div><h2>O que é a alface?</h2>
+        <p class="lead">A alface (<i>Lactuca sativa</i>) é uma hortaliça folhosa muito consumida no Brasil, principalmente em saladas. É conhecida pela variedade de formatos, cores e texturas, além de ser uma opção leve e versátil na alimentação.</p>
+        <p>Existem tipos como crespa, lisa, americana, romana, mimosa e roxa. Cada variedade apresenta características próprias e pode ser escolhida de acordo com o clima, o sistema de produção e a preferência do consumidor.</p>
+        <div class="facts"><div class="fact"><b>Folhosa</b><span>Parte consumida: folhas</span></div><div class="fact"><b>Várias cores</b><span>Verde e tons arroxeados</span></div><div class="fact"><b>Versátil</b><span>Saladas e outras receitas</span></div></div>
+      </div>
+      <img class="intro-img" src="https://images.unsplash.com/photo-1556801712-76c8eb07bbc9?auto=format&fit=crop&w=1000&q=85" alt="Folhas frescas de alface">
+    </div>
+  </section>
+  <section class="section" id="manejo">
+    <div class="section-head"><div class="kicker">02 · Produção passo a passo</div><h2>Etapas do manejo da alface</h2><p class="lead">O manejo reúne os cuidados necessários para que a planta cresça saudável, com boa aparência e qualidade para o consumo.</p></div>
+    <div class="steps">
+      <article class="step"><div class="number">1</div><h3>Preparo do solo</h3><p>Escolher um local com boa luminosidade e drenagem. Revolver e nivelar o solo, formar canteiros e incorporar matéria orgânica bem curtida conforme a necessidade.</p></article>
+      <article class="step"><div class="number">2</div><h3>Produção de mudas</h3><p>Semear em bandejas ou recipientes próprios, utilizando substrato adequado. Manter a umidade sem encharcar e proteger as mudas de condições extremas.</p></article>
+      <article class="step"><div class="number">3</div><h3>Transplantio</h3><p>Quando as mudas estiverem bem desenvolvidas e com folhas verdadeiras, transferi-las para os canteiros, respeitando o espaçamento recomendado para a variedade.</p></article>
+      <article class="step"><div class="number">4</div><h3>Irrigação</h3><p>Manter o solo úmido, mas não encharcado. A irrigação deve ser ajustada ao clima, ao tipo de solo e à fase de desenvolvimento da planta.</p></article>
+      <article class="step"><div class="number">5</div><h3>Adubação e capina</h3><p>Fornecer nutrientes de acordo com a análise do solo e retirar plantas espontâneas que competem por água, luz e nutrientes.</p></article>
+      <article class="step"><div class="number">6</div><h3>Monitoramento</h3><p>Observar frequentemente folhas e raízes para identificar pragas e doenças no início. Manter o canteiro limpo e evitar excesso de umidade.</p></article>
+    </div>
+  </section>
+  <section class="section" id="organico">
+    <div class="organic">
+      <div class="organic-grid">
+        <div><div class="kicker">03 · Manejo sustentável</div><h2>Possibilidades do cultivo orgânico</h2>
+          <p>O cultivo orgânico busca produzir alimentos com práticas que favorecem a vida do solo, a biodiversidade e o equilíbrio do ambiente. O planejamento e a prevenção são fundamentais.</p>
+          <ul class="checklist">
+            <li><b>Composto orgânico:</b> matéria orgânica decomposta e estabilizada para melhorar o solo.</li>
+            <li><b>Adubação verde:</b> cultivo de plantas que depois são incorporadas ou deixadas sobre o solo.</li>
+            <li><b>Cobertura do solo:</b> palhada para reduzir a perda de água e proteger a terra.</li>
+            <li><b>Rotação de culturas:</b> alternância de espécies para ajudar a quebrar ciclos de pragas e doenças.</li>
+            <li><b>Controle preventivo:</b> inspeção das plantas, higiene dos canteiros e conservação de inimigos naturais.</li>
+          </ul>
+          <p><b>Importante:</b> produtos usados no controle de pragas devem ser permitidos para a produção orgânica e aplicados conforme orientação técnica e legislação.</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1592982537447-6f2a6a0a2f7c?auto=format&fit=crop&w=1000&q=85" alt="Horta com cultivo de hortaliças">
+      </div>
+    </div>
+  </section>
+  <section class="section" id="colheita">
+    <div class="section-head"><div class="kicker">04 · Momento de colher</div><h2>Como acontece a colheita?</h2><p class="lead">A alface deve ser colhida quando atingir o tamanho e o desenvolvimento característicos da variedade, apresentando folhas firmes, frescas e sem sinais de deterioração.</p></div>
+    <div class="harvest-grid">
+      <img src="https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?auto=format&fit=crop&w=1000&q=85" alt="Colheita de hortaliças em uma horta">
+      <div class="card"><h3>Cuidados durante a colheita</h3><p>• Preferir horários mais frescos do dia, quando possível.<br>• Utilizar faca ou ferramenta limpa e higienizada.<br>• Manusear as plantas com cuidado para não amassar as folhas.<br>• Separar unidades machucadas, doentes ou com sinais de deterioração.<br>• Manter as hortaliças protegidas do sol e encaminhá-las rapidamente para a etapa de pós-colheita.</p><br><h3>Por que esses cuidados importam?</h3><p>A alface é delicada. Danos físicos e exposição ao calor aceleram a perda de água e reduzem sua vida útil.</p></div>
+    </div>
+  </section>
+  <section class="section" id="armazenamento">
+    <div class="storage">
+      <div class="kicker" style="color:#d8edb9">05 · Depois da colheita</div><h2>Limpeza e armazenamento</h2>
+      <p class="lead">Após a colheita, a higiene e a refrigeração ajudam a manter a qualidade da alface por mais tempo.</p>
+      <div class="storage-grid">
+        <div class="storage-item"><b>1. Selecionar e higienizar</b><span>Retirar folhas danificadas. Lavar em água potável e, para consumo cru, higienizar com produto próprio para alimentos, seguindo o rótulo.</span></div>
+        <div class="storage-item"><b>2. Escorrer e proteger</b><span>Retirar o excesso de água e guardar em recipiente limpo, fechado ou em saco próprio para alimentos, evitando amassar as folhas.</span></div>
+        <div class="storage-item"><b>3. Refrigerar</b><span>Manter na geladeira, preferencialmente na gaveta de hortaliças. Evitar congelar, pois a alface não tolera bem o congelamento.</span></div>
+      </div>
+      <p class="notice">A duração varia conforme o frescor inicial, a temperatura e o manuseio. Em casa, a Embrapa indica que a alface inteira refrigerada pode durar em torno de 3 a 4 dias, quando bem conservada.</p>
+    </div>
+  </section>
+  <section class="sources">
+    <h3>Fontes para aprofundar</h3>
+    <p>Conteúdo educativo elaborado com apoio de publicações técnicas da Embrapa:</p>
+    <ul>
+      <li><a href="https://www.embrapa.br/web/hortalicas/hortalica-nao-e-so-salada/alface" target="_blank" rel="noopener">Embrapa Hortaliças — Alface: características e conservação</a>.</li>
+      <li><a href="https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/780841" target="_blank" rel="noopener">Embrapa — Cultivo da alface em sistema orgânico de produção</a>.</li>
+      <li><a href="https://www.embrapa.br/web/hortalicas/busca-de-publicacoes/-/publicacao/1009227/manual-de-boas-praticas-agricolas-na-producao-de-alface" target="_blank" rel="noopener">Embrapa — Manual de boas práticas agrícolas na produção de alface</a>.</li>
+    </ul>
+  </section>
+</main>
+<footer>🌿 Da Horta à Mesa · Um guia educativo sobre o cultivo da alface</footer>
+<button class="backtop" id="backtop" aria-label="Voltar ao topo">↑</button>
+<script>
+  const backtop = document.getElementById('backtop');
+  const topbar = document.querySelector('.topbar');
+  const progress = document.getElementById('scroll-progress');
+  const navLinks = [...document.querySelectorAll('.navlinks a')];
+  const sections = navLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+
+  // Revela os blocos conforme entram na tela.
+  const revealTargets = document.querySelectorAll('.section-head, .intro-grid, .step, .organic, .organic-grid, .harvest-grid, .storage, .sources, .fact');
+  revealTargets.forEach((el, index) => {
+    el.classList.add('reveal');
+    if (el.classList.contains('step')) el.style.transitionDelay = `${(index % 3) * 90}ms`;
+  });
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    revealTargets.forEach(el => revealObserver.observe(el));
+
+    const sectionObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
+        }
+      });
+    }, {rootMargin: '-30% 0px -60% 0px'});
+    sections.forEach(section => sectionObserver.observe(section));
+  } else {
+    revealTargets.forEach(el => el.classList.add('visible'));
+  }
+
+  function updateScrollEffects() {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const percentage = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+    progress.style.width = `${percentage}%`;
+    backtop.style.display = window.scrollY > 500 ? 'block' : 'none';
+    topbar.classList.toggle('scrolled', window.scrollY > 10);
+  }
+  window.addEventListener('scroll', updateScrollEffects, {passive:true});
+  updateScrollEffects();
+  backtop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+</script>
+</body>
+</html>
